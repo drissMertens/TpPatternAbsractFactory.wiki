@@ -1,0 +1,1 @@
+Le pattern Abstract Factory permet, à partir d'une interface, de créer une famille d'objets sans pour autant spécifier de classes concrètes. C'est de ce pattern dont nous aurons besoin pour créer nos différentes pièces pour ordinateurs fixes ou ordinateurs portables.
